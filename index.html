@@ -90,11 +90,12 @@ nav a:first-child{margin-right:auto}nav a:first-child span{display:grid;place-it
 <section class="band" id="projects"><div class="in sec"><h2>Projects</h2><div>
 <article class="item"><h3>PharmaChain Integrity</h3><small>Solo project for my blockchain minor</small>
 <p>Shows when someone secretly changes a medicine’s manufacturing record.</p>
-<ul><li><b>Problem:</b> after a record is approved, someone with database access could still edit it</li><li><b>Solution:</b> each approved record gets a digital fingerprint saved on a blockchain, so any later edit shows</li><li><b>Safety:</b> two separate keys must approve, so one stolen key can’t fake a record</li><li><b>Extra check:</b> it flags unusual approvals, such as ones done far too fast</li><li><b>Tested:</b> 188 automated tests</li></ul>
+<ul><li><b>Problem:</b> after a record is approved, someone with database access could still edit it</li><li><b>Solution:</b> each approved record gets a digital fingerprint saved on a blockchain, so any later edit shows</li><li><b>Safety:</b> two separate keys must approve, so one stolen key can’t fake a record</li><li><b>Extra check:</b> it flags unusual approvals, such as ones done far too fast</li><li><b>Tested:</b> 180+ automated tests</li></ul>
 <div class="shots one"><figure><picture><source media="(max-width:620px)" srcset="pharmachain-tamper-small.webp" width="1038" height="490"><img src="pharmachain-tamper.webp" width="1500" height="972" alt="PharmaChain screen for a mixing record: the net weight 44.6 is highlighted in red above a message reading Tampered, hash mismatch detected"></picture><figcaption>The real app catching an edit made directly in the database. The weight was approved as 48.2. Run locally with sample data.</figcaption></figure></div>
 <div class="demo" id="demo"><div><label for="weight">Try the idea yourself: change the weight<span>Batch PCM-0417, approved at 48.2 kg</span><input id="weight" value="48.2" inputmode="decimal" autocomplete="off"></label></div>
 <div class="res"><strong id="state" aria-live="polite">Record is genuine</strong><p id="why">Its fingerprint matches the approved one.</p><p>Approved: <code id="was"></code><br>Now: <code id="now"></code></p><button class="btn" id="undo" hidden>Put it back</button></div></div>
-<p class="note">Sample data. This mini demo runs in your browser, not on a blockchain. Full demo on request.</p>
+<p class="note">Sample data. This mini demo runs in your browser, not on a blockchain.</p>
+<a class="btn" href="pharmachain/">Try the live demo</a>
 <p class="tools"><b>Tools:</b> Solidity, TypeScript, Node.js, Express, PostgreSQL, Prisma, React, Foundry</p></article>
 
 <article class="item"><h3>Employee Management System</h3><small>Solo project</small>
@@ -103,7 +104,7 @@ nav a:first-child{margin-right:auto}nav a:first-child span{display:grid;place-it
 <p class="tools"><b>Tools:</b> Java 21, Spring Boot, Spring Data JPA, React, Vite</p>
 <div class="shots"><figure><img src="ems-leave.webp" width="1100" height="717" alt="Leave page: a manager's own requests with their status, and a list of pending requests to approve or reject"><figcaption>Leave requests and approvals</figcaption></figure><figure><img src="ems-attendance.webp" width="1100" height="717" alt="Attendance page: check in and check out buttons above a table of daily times"><figcaption>Check in, check out and history</figcaption></figure></div>
 <p class="note" style="margin-bottom:0">Screens shown with sample data.</p>
-<a class="btn" href="https://github.com/JenshitaKota/employee-management-system">View code on GitHub</a></article>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="employee-app/">Try the live demo</a><a class="btn" href="https://github.com/JenshitaKota/employee-management-system">View code on GitHub</a></div></article>
 
 <article class="item"><h3>Attacker trap (honeypot)</h3><small>Team DeceptX, 2nd place at Navodaya Ideathon 3.0, February 2026</small>
 <p>A fake environment that lures attackers in, detects them and traps them.</p></article>
